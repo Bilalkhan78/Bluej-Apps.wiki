@@ -5,7 +5,7 @@ Welcome to the Bluej-Apps wiki!
 ## Course: {BSC Computing}
 The reason I wanted to do this is course is because I am really interested in what a person can achieve by using websites/applications on a computer. my main interest is software's as i studied a bit of that in college and i really liked it  
 ## CO452 Lesson : {Fri 10:00 Andrew}
-1. [App21-01-Enrollments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)   
+1. [App21-01-Enrollments]()   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
