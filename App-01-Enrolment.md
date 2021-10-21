@@ -36,9 +36,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage1.jpg)    
 
 *To be replaced by a link to the students own text file*  
-
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests01.txt)
-
+[tests](https://github.com/Bilalkhan78/Bluej-Apps/blob/master/app211-enrollments/tests/Tests%2001.txt)
 ## New Requirements
 1. A new class called Module
 2. Variables for the code, title and credit value for a Module
